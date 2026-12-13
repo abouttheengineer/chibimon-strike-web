@@ -113,6 +113,7 @@ h1, h2, h3 { line-height: 1.4; word-break: auto-phrase; }
 .terms thead th { background: var(--sky); }
 .terms tbody th, .terms td:nth-child(2) { white-space: nowrap; }
 @media (max-width: 520px) { .terms { font-size: 13px; } .terms th, .terms td { padding: 10px 7px; } }
+.h1__name { display: block; margin-bottom: 8px; font-size: .5em; }
 .form__note { margin: 16px auto 0 !important; font-size: 13px; }
 
 .btn { display: inline-block; padding: 12px 36px; background: var(--navy); color: #fff; border-radius: 999px; font-weight: 800; text-decoration: none; }
