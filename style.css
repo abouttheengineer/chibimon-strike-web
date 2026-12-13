@@ -96,6 +96,13 @@ h1, h2, h3 { line-height: 1.4; word-break: auto-phrase; }
 
 .card__img { display: block; width: calc(100% + 48px); max-width: none; margin: -24px -24px 16px; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 17px 17px 0 0; border-bottom: 3px solid var(--navy); }
 
+.legal { max-width: 720px; }
+.legal h1 { margin: 0 0 24px; font-size: clamp(23px, 5vw, 32px); }
+.section .legal h2, .legal h2 { margin: 36px 0 12px; text-align: left; font-size: 19px; }
+.legal h3 { margin: 16px 0 4px; font-size: 16px; }
+.legal ul { margin: 0; padding-left: 1.4em; }
+.form__note { margin: 16px auto 0 !important; font-size: 13px; }
+
 .btn { display: inline-block; padding: 12px 36px; background: var(--navy); color: #fff; border-radius: 999px; font-weight: 800; text-decoration: none; }
 
 .footer { padding: 32px 0; background: var(--navy); color: #fff; text-align: center; font-size: 14px; }
