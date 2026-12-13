@@ -7,7 +7,7 @@
   <meta name="description" content="英語を教え込むより、気軽なおしゃべりを楽しむ講師を募集します。">
   <link rel="icon" href="assets/icon.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/icon.png">
-  <link rel="stylesheet" href="style.css?v=20261213h">
+  <link rel="stylesheet" href="style.css?v=20261213k">
 </head>
 <body>
 
@@ -17,7 +17,8 @@
         <img src="assets/icon.png" alt="" width="40" height="40">
         <span>ちびモン <span class="nowrap">ストライクイングリッシュ</span></span>
       </a>
-      <nav class="nav__links" aria-label="サイト内">
+      <button type="button" class="nav__toggle" aria-expanded="false" aria-controls="site-menu" aria-label="メニューを開く"><span></span><span></span><span></span></button>
+      <nav class="nav__links" id="site-menu" aria-label="サイト内">
         <a href="./">トップ</a>
         <a href="camp.html">イングリッシュキャンプ</a>
       </nav>
@@ -106,5 +107,6 @@
     </div>
   </footer>
 
+  <script src="nav.js?v=1"></script>
 </body>
 </html>
